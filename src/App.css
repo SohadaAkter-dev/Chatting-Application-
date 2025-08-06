@@ -1,0 +1,396 @@
+/* button start */
+.button1{
+    transition: .4s;
+    @apply px-1 py-1 lg:px-3 lg:py-1 text-[16px] lg:text-sm font-medium bg-secondary capitalize rounded-lg w-full hover:bg-primary font-poppins hover:text-white transform hover:scale-[1.1] cursor-pointer
+}
+.button2{
+    transition: .4s;
+    @apply px-1 py-1 lg:px-3 lg:py-1 text-[16px] lg:text-sm font-medium bg-fifth capitalize rounded-lg w-full hover:bg-primary font-poppins text-white hover:text-fourth transform hover:scale-[1.1] cursor-pointer
+}
+.button3{
+    transition: .4s;
+    @apply px-1 py-1 lg:px-3 lg:py-1 text-[16px] lg:text-sm font-medium bg-primary capitalize rounded-lg w-full hover:bg-primary font-poppins text-white hover:text-fourth transform hover:scale-[1.1] cursor-pointer
+}
+.button4{
+    transition: .4s;
+    @apply px-1 py-1 w-[200px] text-[16px] lg:text-sm font-medium bg-primary capitalize rounded-lg w-full  font-poppins text-white text-center
+}
+.button5{
+    transition: .4s;
+    @apply px-1 py-1 w-[200px] text-[16px] lg:text-sm font-medium bg-secondary capitalize rounded-lg w-full  font-poppins text-black text-center cursor-pointer hover:bg-fifth text-white
+}
+/* button end */
+
+/* scrollbar start */
+::-webkit-scrollbar{
+    @apply w-[5px]
+}
+::-webkit-scrollbar-thumb{
+    @apply bg-primary rounded-lg
+}
+/* scrollbar end */
+
+/* registration start */
+#registration{
+    @apply bg-[#E8F6FF]  flex items-center px-2 lg:px-20 md:h-screen 
+}
+#registration .main{
+    @apply container mx-auto  flex justify-between flex-wrap items-center 
+}
+#registration .main .left{ 
+    @apply w-full md:w-[50%] bg-white px-10 pb-10 rounded-lg py-2 shadow-[0_20px_50px_rgba(8,_112,_184,_0.5)] mt-5 md:mt-0
+}
+#registration .main .left p{
+    @apply font-poppins 
+}
+#registration .main .left p a{
+    @apply font-bold font-nunito  
+}
+#registration .main .left img{
+    @apply w-[150px] h-[100px] m-auto items-center
+}
+#registration .main .left .reg-text{
+    @apply text-center
+}  
+#registration .main .left .reg-text h1{
+    @apply text-2xl capitalize font-bold font-poppins text-primary
+}
+#registration .main .left .reg-text p{
+    @apply text-secondary text-base md:text-[18px] font-bold font-nunito
+}
+#registration .main .left .reg-input{ 
+    @apply relative 
+} 
+.label-input{
+    position: absolute;
+    top: 25px;
+    left: 0.5rem; 
+    color: black;
+    cursor: text;
+    transition:  top 200ms ease-in,left 200ms ease-in,font-size 200ms ease-in;
+    font-family: nunito;
+    font-weight: 600;
+    font-size: 18px;
+}
+.form-input:focus ~ .label-input,
+.form-input:not(:placeholder-shown).form-input:not(:focus) ~ .label-input{ 
+    background-color: white;
+    border-radius: 5px;
+    padding-left: 5px;
+    padding-right: 5px; 
+    top: 8px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-weight:bolder;
+    left: 0.8rem;  
+} 
+.form-input::placeholder{
+    font-size: 16px;
+    opacity: 0;
+    transition: all .3s;
+}
+.form-input:focus::placeholder{
+    opacity: 1;
+    animation-delay: 0.2s;
+} 
+#registration .main .left .reg-input .error{
+    @apply absolute right-0 text-[10px] md:text-[14px]  text-red-500 px-1 rounded font-medium absolute top-6 md:top-5 font-nunito
+} 
+#registration .main .left .reg-input input{
+    @apply w-full mt-[15px] py-[8px] px-[5px] rounded-lg px-[10px] outline-none border-2  border-[#2A79CF] font-nunito text-[18px] text-primary font-bold
+} 
+#registration .main .left .reg-input button{
+    @apply block m-auto mt-[15px]  py-[2px] bg-[#32BBED] text-[#0239B0] font-bold text-[18px] rounded-lg mb-[10px] font-nunito
+} 
+#registration .main .right{
+    @apply w-[80%] md:w-[40%]  mx-auto
+}   
+/* google button */
+.login-with-google-btn svg{
+    @apply text-[20px]
+}
+.login-with-google-btn {  
+    display: block;
+    margin: auto;
+    margin-bottom: 8px;
+    transition: background-color .3s, box-shadow .3s;
+    padding: 12px 16px 12px 16px;
+    border: none;
+    border-radius: 3px;
+    box-shadow: 0 -1px 0 rgba(0, 0, 0, .04), 0 1px 1px rgba(0, 0, 0, .25);
+    color: #757575;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,Cantarell,"Fira Sans","Droid Sans","Helvetica Neue",sans-serif;
+    background-color: white;
+    background-repeat: no-repeat;
+    background-position: 12px 11px;
+    
+    &:hover {
+      box-shadow: 0 -1px 0 rgba(0, 0, 0, .04), 0 2px 4px rgba(0, 0, 0, .25);
+    }
+    &:active {
+      background-color: #eeeeee;
+    }
+    &:focus {
+      outline: none;
+      box-shadow: 
+        0 -1px 0 rgba(0, 0, 0, .04),
+        0 2px 4px rgba(0, 0, 0, .25),
+        0 0 0 3px #c8dafc;
+    } 
+  } 
+/* google button */
+
+/* registration end */
+
+/* sidebar start */
+/* #sideMenu {
+    @apply flex 
+}
+#sideMenu .sidebar{
+    @apply  text-center 
+}
+#sideMenu main{
+    @apply w-[100%] p-[20px]
+}
+#sideMenu .sidebar{
+    @apply bg-[#0239B0] text-[#fff] h-full h-[100vh]
+}
+#sideMenu .top-section{
+    @apply flex justify-between items-center py-[30px] px-[10px]
+}
+#sideMenu .bars{
+    @apply cursor-pointer text-[25px]  text-[#fff] w-[50px] rounded-l-lg 
+}
+#sideMenu .top-section .logo{
+    @apply h-[100px] w-[100px]  rounded-full
+}
+#sideMenu .top-section .logo img{
+    @apply object-cover h-[100px] w-[100px] rounded-full
+}
+#sideMenu .link{
+    @apply flex items-center px-[10px] py-[15px] gap-[10px] 
+}
+#sideMenu .link .link-text{
+    @apply w-[130px] text-start text-[18px] 
+}
+#sideMenu .link .icon{
+    @apply text-[25px] bg-white px-[10px] py-[5px] text-[#000] w-[50px] rounded-l-lg  
+}
+#sideMenu .active{
+    @apply bg-[#32BBED] text-[#000] font-bold
+} */
+/* sidebar end */
+
+/* sidebar start */
+#sidemenu{
+    @apply bg-[#0239B0]  text-white flex lg:block
+} 
+#sidemenu .sidebar{
+    @apply flex justify-between items-center md:gap-[20px] lg:p-[30px]  
+} 
+#sidemenu .logo img{
+    @apply lg:w-[100px] lg:h-[100px] rounded-full object-cover flex  w-[40px] h-[40px] mr-[15px] ml-[10px] 
+} 
+#sidemenu .bars{
+    @apply cursor-pointer text-[25px]  text-[#fff]  rounded-l-lg hidden lg:block 
+}
+#sidemenu .link{
+    @apply lg:pl-[30px] lg:mb-[20px] lg:pt-[5px] pb-[5px] flex items-center lg:gap-[10px] text-[18px] pr-[10px] 
+} 
+#sidemenu .icon{
+    @apply text-[25px] lg:text-[40px] bg-white lg:px-[5px] lg:py-[5px] text-[#000] lg:w-[50px] rounded-l-lg inline lg:flex 
+}
+#sidemenu .one{
+    @apply  hidden lg:block
+}
+#sidemenu .menu-item{
+    @apply flex justify-around lg:block  h-[70px]  lg:h-[80vh]  w-full lg:w-[250px] 
+}
+#sidemenu .active{
+    @apply  bg-[#32BBED] text-[#000] font-bold  p-[10px] lg:px-[30px]
+}
+/* sidebar end */
+
+/* profile start */
+.profile{
+    @apply block lg:flex 
+}
+.profile-details{
+    @apply text-center mx-auto w-[100%]  lg:p-5 p-2
+} 
+.profile-details .profile-text img{
+    @apply w-[100px] h-[100px] 
+}
+ .profile-img{
+     @apply relative mx-auto w-[100px] h-[100px] rounded-full object-cover overflow-hidden cursor-pointer
+    }
+    .profile-img:hover .profile-icon{
+        @apply flex
+    }
+ .profile-icon{
+     @apply hidden absolute top-0 left-0 bg-primary h-full w-full flex justify-center items-center bg-opacity-50
+    }
+    .proback{
+        @apply px-2 py-2 bg-secondary rounded-lg 
+    } 
+    .profileUpModal{
+        @apply bg-black fixed top-0 left-0 z-[999] rounded-lg mx-auto w-screen h-screen items-center flex justify-center bg-opacity-50 
+    } 
+    /* .profileUpModal .upload{
+        @apply p-5  border-2 border-dashed w-[400px] mx-auto cursor-pointer
+    } */
+    .profileUpModal .upload svg{
+        @apply text-[100px] mx-auto text-primary 
+    }
+    .profileUpModal p{
+        @apply  font-bold text-xl text-center mb-5
+    }
+    .profileUpModal .button2{
+        @apply mt-5
+    }
+    .profileimg{
+       @apply  w-[100px] h-[100px] bg-red-500 rounded-full overflow-hidden
+    }
+    .img-preview{
+       @apply  w-[100px] h-[100px] bg-red-500 rounded-full overflow-hidden
+    }
+    .cropimg{
+        @apply rounded-full overflow-hidden
+    }
+.profile-icon svg{
+    @apply text-white text-3xl 
+}
+.profile-details .profile-text h1{
+    @apply font-poppins text-primary
+}
+.profile-details .profile-item{
+    @apply  mx-auto block md:flex justify-around mt-[20px]
+}
+.profile-details .profile-item .listItem{
+    @apply w-full md:w-[48%]  md:p-5 pb-5 rounded-lg shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)] overflow-hidden hover:overflow-y-scroll mb-[30px] lg:mb-[0px]
+}
+/* profile end */
+
+/* item start */ 
+.list{
+    @apply h-[300px] p-2 lg:p-0
+}
+.list .list-header{
+    @apply flex justify-between items-center sticky top-[-22px] mt-[-10px] bg-white z-50 pt-2
+}
+.list .list-header h1{
+    @apply text-xl font-bold text-secondary font-poppins 
+}
+.list .list-header svg{
+    @apply text-xl font-bold text-secondary font-poppins
+}
+.list .listitem{
+    @apply md:block lg:block xl:flex flex justify-between p-2 items-center border-b border-b-primary 
+}
+.list .listdetails{
+    @apply flex items-center gap-2 md:gap-1 lg:gap-2 pb-2
+}
+.list .listdetails .listText h1{
+    @apply text-[18px]  font-bold text-primary font-nunito 
+}
+.list .list-btn{
+    @apply gap-2 md:block lg:block flex xl:flex
+}
+.list .list-btn button{
+    @apply md:mb-2 lg:mb-2
+}
+.list .listdetails .listText p{
+    @apply text-[12px]  text-third font-poppins
+}
+.list .listdetails .img{
+    @apply w-[40px] h-[40px] lg:w-[70px] lg:h-[70px] md:w-[60px] md:h-[60px] rounded-full  overflow-hidden bg-primary
+}
+.list .listdetails .img img{
+    @apply w-full
+}
+/* item end */
+
+/* friend start */
+.friend{
+    @apply block lg:flex w-full
+} 
+.friend .friend-item{
+    @apply w-[100%] p-5
+}
+/* friend end */
+/* request start */  
+.request .list{
+    @apply  h-[100%] shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)] p-5 rounded-lg
+}
+.request .listitem{
+    @apply block md:flex
+}
+.request .list-btn{ 
+    @apply gap-2  flex justify-evenly
+}
+.popup-btn{
+    @apply w-[400px] p-[20px] shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)] bg-fourth absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] z-[9999]  rounded-lg
+}
+/* request end */
+
+/* suggest start */
+.suggest{
+    @apply lg:flex block w-full 
+}
+.suggest-item{
+    @apply block md:flex w-[100%] justify-between p-2 md:p-5  
+}
+.suggest-item .listItem{
+    @apply h-[350px] w-full md:w-[48%] md:mt-[0px]  hover:overflow-y-scroll overflow-hidden  p-5 rounded-lg mt-[30px] shadow-[0_20px_30px_rgba(8,_112,_184,_0.7)]
+} 
+.suggest-item .list-btn {
+    display: block;
+    width: 25%;
+}
+.suggest-item .list-btn button{
+    @apply mt-2 
+}
+/* suggest end */
+
+/* settingsNav start */
+.block{
+    @apply w-[100%] 
+}   
+.block .nav{
+    @apply w-[100%] 
+}
+/* settingsNav end */
+
+#SeconNav .menu-item{
+    @apply flex justify-around  h-[50px] bg-secondary items-center m-5  rounded-lg
+}
+#SeconNav .menu-item .link{
+    @apply  font-bold flex justify-between
+}
+
+#SeconNav .active{
+    @apply bg-red-600 h-[100%] p-[10px] rounded-lg
+}
+.blocklis .listdetails{
+    @apply  flex justify-between
+}
+.blocklis .list .list-header{
+    @apply flex justify-between items-center sticky top-[-22px] mt-[-10px] bg-white z-50 pt-5
+}
+.blocklis .list{
+    @apply  m-5  w-[300px] h-[310px] shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)]  hover:overflow-y-scroll overflow-hidden  p-2 rounded-lg
+}
+
+/* settings */
+.settings{
+    @apply block md:flex
+}
+/* settings */ 
+
+/* chatting start */
+.chat{
+   @apply flex justify-between w-[100%]  lg:p-5 p-2
+}
+/* chatting end */
